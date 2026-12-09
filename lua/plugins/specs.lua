@@ -9,5 +9,6 @@ return {
 	{ src = gh("nvim-neotest/nvim-nio") },
 	{ src = gh("nvim-telescope/telescope.nvim") },
 	{ src = gh("tpope/vim-dotenv") },
+	{ src = gh("kevinhwang91/promise-async") }, -- This is the key missing piece
 	{ src = gh("adalessa/laravel.nvim") },
 }

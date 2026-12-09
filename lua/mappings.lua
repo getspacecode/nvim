@@ -303,4 +303,20 @@ vim.keymap.set("n", "<C-\\>", "<cmd>ToggleTerm<CR>", {
 vim.keymap.set("t", "<C-\\>", "<cmd>ToggleTerm<CR>", {
 	desc = "Close terminal",
 })
+local mapp = vim.keymap.set
+mapp("n", "<leader>ll", function()
+	Laravel.pickers.laravel()
+end, { desc = "Laravel: Picker" })
+mapp("n", "<leader>la", function()
+	Laravel.pickers.artisan()
+end, { desc = "Laravel: Artisan" })
+mapp("n", "<leader>lr", function()
+	Laravel.pickers.routes()
+end, { desc = "Laravel: Routes" })
+mapp("n", "<leader>lm", function()
+	Laravel.pickers.make()
+end, { desc = "Laravel: Make" })
+mapp("n", "<leader>lu", function()
+	Laravel.commands.run("hub")
+end, { desc = "Laravel: Artisan Hub" })
 return M

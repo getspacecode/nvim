@@ -24,7 +24,8 @@ require("nvim-treesitter").install({
 	"graphql",
 	"csharp",
 	"php",
-})
+	"json",
+}):wait(300000)
 local ok2, mv = pcall(require, "markview")
 if ok2 then
 	mv.setup({

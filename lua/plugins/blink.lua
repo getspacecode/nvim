@@ -14,6 +14,7 @@ require("nvim-ts-autotag").setup()
 blink.setup({
 	keymap = {
 		preset = "enter",
+		["<C-j>"] = { "show", "show_documentation", "hide_documentation" },
 	},
 
 	sources = {
@@ -23,6 +24,7 @@ blink.setup({
 			"path",
 			"snippets",
 			"buffer",
+			"laravel",
 		},
 
 		providers = {
@@ -51,6 +53,11 @@ blink.setup({
 			buffer = {
 				name = "Buffer",
 				module = "blink.cmp.sources.buffer",
+			},
+			laravel = {
+				name = "Laravel",
+				module = "laravel.extensions.completion.blink",
+				score_offset = 95,
 			},
 		},
 	},

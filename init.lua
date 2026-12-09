@@ -1,9 +1,7 @@
 if vim.loader then
 	vim.loader.enable()
 end
-vim.pack.add(require("plugins.specs"), {
-	load = true,
-})
+vim.pack.add(require("plugins.specs"), { load = true })
 require("opts").initial()
 
 require("plugins.cpt")

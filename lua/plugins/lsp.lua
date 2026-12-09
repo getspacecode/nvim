@@ -77,10 +77,15 @@ vim.lsp.enable({
 vim.lsp.config("intelephense", {
 	cmd = { "intelephense", "--stdio" },
 	filetypes = { "php" },
-	root_markers = {
-		"composer.json",
-		".git",
+	root_markers = { "composer.json", "artisan", ".git" },
+	settings = {
+		intelephense = { files = { maxSize = 2000000 } },
 	},
 })
-
+vim.lsp.enable("laravel_lsp")
+vim.lsp.config("laravel_lsp", {
+	cmd = { "laravel-lsp" },
+	filetypes = { "php", "blade" },
+	root_markers = { "artisan" },
+})
 vim.lsp.enable("intelephense")
